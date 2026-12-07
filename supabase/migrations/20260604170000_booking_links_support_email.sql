@@ -4,8 +4,7 @@ INSERT INTO public.portal_settings (key, value) VALUES
     "title": "Book a 1-on-1 meeting",
     "subtitle": "Pick a time that works for you",
     "links": [
-      { "label": "Book with Shizu", "url": "https://calendly.com/shizu-remaxex", "note": "" },
-      { "label": "Book with Gurpreet", "url": "https://calendly.com/hr-remaxex/30min", "note": "Mention Boldtrail 1-on-1" }
+      { "label": "Book with Shizu", "url": "https://calendly.com/shizu-remaxex", "note": "Business & Marketing Consultation · Boldtrail 1-on-1" }
     ]
   }')
 ON CONFLICT (key) DO NOTHING;

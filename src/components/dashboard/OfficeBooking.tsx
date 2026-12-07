@@ -27,9 +27,9 @@ interface OfficeBookingProps {
   agentEmail?: string | null;
 }
 
-// 9 AM - 6 PM hourly slots
-const SLOTS = Array.from({ length: 9 }, (_, i) => {
-  const h = 9 + i;
+// 6 AM - 10 PM hourly slots
+const SLOTS = Array.from({ length: 17 }, (_, i) => {
+  const h = 6 + i;
   return { value: `${h.toString().padStart(2, "0")}:00`, label: `${h > 12 ? h - 12 : h}:00 ${h >= 12 ? "PM" : "AM"}` };
 });
 
